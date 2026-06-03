@@ -1,0 +1,8 @@
+Mini Transaction Statement
+Account Number,Customer Name,Balance
+123,Salim,-2000.0
+
+Transaction ID,Transaction Type,Amount
+1,Deposit,1000.0
+2,Withdraw,6000.0
+2,Deposit,2000.0

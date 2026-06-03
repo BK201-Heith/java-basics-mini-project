@@ -1,0 +1,4 @@
+transactionId,accountNumber,type,amount
+1,123,Deposit,1000.0
+2,123,Withdraw,6000.0
+2,123,Deposit,2000.0
